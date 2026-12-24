@@ -25,7 +25,8 @@ Detail yang sengaja dibuat terbaca sekali lihat:
 
 - Papan kayu besar di dahi rubah: **FOX & CO.**
 - Banner teal di bawahnya: **LOST SOCKS FOUND**
-- Nomor toko **7** besar di pintu kayu, di tengah moncong putih
+- Nomor toko **7** besar di pintu kayu, di tengah moncong putih — angka ini
+  adalah nomor alamat toko, sejajar dengan nama **FOX & CO.** di papan dahi
 - Ekor rubah melengkung jadi awning di atas jendela display kaus kaki
 - Bendera segitiga warna-warni terbentang di antara kedua telinga
 - Trotoar batu, bangku, pot bunga, dan lampu hangat di depan toko
